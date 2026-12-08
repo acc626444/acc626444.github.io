@@ -1,0 +1,252 @@
+{
+  "updatedAt": "2026-10-29T19:20:00-04: 00",
+  "boxes": [
+    {
+      "_id": "fx0000000000000000000001",
+      "name": "Riverside Park Station",
+      "area": "outdoor",
+      "tag": [ "hudson-valley", "parks" ],
+      "currentLocation": {
+        "type": "Point",
+        "coordinates": [ -73.9352, 41.7213 ]
+      },
+      "lastMeasurementAt": "2026-10-29T14:55:00-04:00",
+      "sensors": [
+        {
+          "_id": "fs01a",
+          "title": "Temperature",
+          "unit": "°C",
+          "sensorType": "HDC1080",
+          "lastMeasurement": {
+            "value": "11.4",
+            "createdAt": "2026-10-29T14:55:00-04:00"
+          }
+        },
+        {
+          "_id": "fs01b",
+          "title": "Relative Humidity",
+          "unit": "%",
+          "sensorType": "HDC1080",
+          "lastMeasurement": {
+            "value": "68.2",
+            "createdAt": "2026-10-29T14:55:00-04:00"
+          }
+        },
+        {
+          "_id": "fs01c",
+          "title": "PM2.5",
+          "unit": "µg/m³",
+          "sensorType": "SDS 011",
+          "lastMeasurement": {
+            "value": "6.8",
+            "createdAt": "2026-10-29T14:55:00-04:00"
+          }
+        },
+        {
+          "_id": "fs01d",
+          "title": "PM10",
+          "unit": "µg/m³",
+          "sensorType": "SDS 011",
+          "lastMeasurement": {
+            "value": "12.1",
+            "createdAt": "2026-10-29T14:55:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "_id": "fx0000000000000000000002",
+      "name": "Campus Library Rooftop",
+      "area": "outdoor",
+      "tag": [ "hudson-valley", "campus" ],
+      "currentLocation": {
+        "type": "Point",
+        "coordinates": [ -73.9340, 41.7230 ]
+      },
+      "lastMeasurementAt": "2026-10-29T14:58:00-04:00",
+      "sensors": [
+        {
+          "_id": "fs02a",
+          "title": "Temperature",
+          "unit": "°C",
+          "sensorType": "BME280",
+          "lastMeasurement": {
+            "value": "9.7",
+            "createdAt": "2026-10-29T14:58:00-04:00"
+          }
+        },
+        {
+          "_id": "fs02b",
+          "title": "Air Pressure",
+          "unit": "hPa",
+          "sensorType": "BME280",
+          "lastMeasurement": {
+            "value": "1016.3",
+            "createdAt": "2026-10-29T14:58:00-04:00"
+          }
+        },
+        {
+          "_id": "fs02c",
+          "title": "PM2.5",
+          "unit": "µg/m³",
+          "sensorType": "SDS 011",
+          "lastMeasurement": {
+            "value": "48.9",
+            "createdAt": "2026-10-29T14:58:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "_id": "fx0000000000000000000003",
+      "name": "Makerspace Indoor Monitor",
+      "area": "indoor",
+      "tag": [ "campus" ],
+      "currentLocation": {
+        "type": "Point",
+        "coordinates": [ -73.9335, 41.7225 ]
+      },
+      "lastMeasurementAt": "2026-10-29T14:50:00-04:00",
+      "sensors": [
+        {
+          "_id": "fs03a",
+          "title": "Temperature",
+          "unit": "°C",
+          "sensorType": "SHT31",
+          "lastMeasurement": {
+            "value": "22.1",
+            "createdAt": "2026-10-29T14:50:00-04:00"
+          }
+        },
+        {
+          "_id": "fs03b",
+          "title": "CO2",
+          "unit": "ppm",
+          "sensorType": "SCD30",
+          "lastMeasurement": {
+            "value": "1450",
+            "createdAt": "2026-10-29T14:50:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "_id": "fx0000000000000000000004",
+      "name": "Bike Courier Mobile Kit",
+      "area": "mobile",
+      "tag": [],
+      "currentLocation": {
+        "type": "Point",
+        "coordinates": [ -73.9290, 41.7055 ]
+      },
+      "lastMeasurementAt": "2026-10-29T13:12:00-04:00",
+      "sensors": [
+        {
+          "_id": "fs04a",
+          "title": "PM2.5",
+          "unit": "µg/m³",
+          "sensorType": "SPS30",
+          "lastMeasurement": {
+            "value": "15.2",
+            "createdAt": "2026-10-29T13:12:00-04:00"
+          }
+        },
+        {
+          "_id": "fs04b",
+          "title": "Temperature",
+          "unit": "°C",
+          "sensorType": "SHT31",
+          "lastMeasurement": "data not found"
+        }
+      ]
+    },
+    {
+      "_id": "fx0000000000000000000005",
+      "name": "Old Mill Weather Box",
+      "area": "outdoor",
+      "tag": [ "hudson-valley" ],
+      "currentLocation": {
+        "type": "Point",
+        "coordinates": [ -73.9601, 41.7402 ]
+      },
+      "lastMeasurementAt": "2026-09-14T08:03:00-04:00",
+      "sensors": [
+        {
+          "_id": "fs05a",
+          "title": "Temperature",
+          "unit": "°C",
+          "sensorType": "DHT22",
+          "lastMeasurement": {
+            "value": "18.9",
+            "createdAt": "2026-09-14T08:03:00-04:00"
+          }
+        },
+        {
+          "_id": "fs05b",
+          "title": "Relative Humidity",
+          "unit": "%",
+          "sensorType": "DHT22",
+          "lastMeasurement": {
+            "value": "91.0",
+            "createdAt": "2026-09-14T08:03:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "_id": "fx0000000000000000000006",
+      "name": "Faulty Test Rig",
+      "area": "outdoor",
+      "tag": [ "testing" ],
+      "currentLocation": {
+        "type": "Point",
+        "coordinates": [ -73.9410, 41.7150 ]
+      },
+      "lastMeasurementAt": "2026-10-29T14:39:00-04:00",
+      "sensors": [
+        {
+          "_id": "fs06a",
+          "title": "Temperature",
+          "unit": "°C",
+          "sensorType": "DHT22",
+          "lastMeasurement": {
+            "value": "-999",
+            "createdAt": "2026-10-29T14:39:00-04:00"
+          }
+        },
+        {
+          "_id": "fs06b",
+          "title": "Relative Humidity",
+          "unit": "%",
+          "sensorType": "DHT22",
+          "lastMeasurement": {
+            "value": "NaN",
+            "createdAt": "2026-10-29T14:39:00-04:00"
+          }
+        },
+        {
+          "_id": "fs06c",
+          "title": "PM2.5",
+          "unit": "µg/m³",
+          "sensorType": "SDS 011",
+          "lastMeasurement": {
+            "value": "999.9",
+            "createdAt": "2026-10-29T14:39:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "_id": "fx0000000000000000000007",
+      "name": "New Box (Not Yet Reporting)",
+      "area": "indoor",
+      "tag": [ "campus" ],
+      "currentLocation": {
+        "type": "Point",
+        "coordinates": [ -73.9338, 41.7228 ]
+      },
+      "lastMeasurementAt": "data not found",
+      "sensors": []
+    }
+  ]
+}
