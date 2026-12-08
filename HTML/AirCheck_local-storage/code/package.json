@@ -1,0 +1,17 @@
+{
+  "name": "aircheck",
+  "version": "2.0.0",
+  "description": "AirCheck: environmental sensor explorer with an Express server for openSenseMap data.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
