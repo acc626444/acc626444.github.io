@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AirCheck: Environmental Sensor Readings</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="frontend/app.js"></script>
+    <link rel="icon" href="data:,">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="page-width">
+        <p class="eyebrow">Project 2</p>
+        <h1>AirCheck</h1>
+        <p>Check recent temperature, humidity, and air-quality readings from nearby environmental sensor stations before heading
+        outside.</p>
+      </div>
+    </header>
+
+    <main class="page-width">
+        <section aria-labelledby="data-heading">
+            <h2 id="data-heading">Stations</h2>
+            
+            <div class="filters" role="group" aria-label="Filter by">
+              <button type="button" data-group="all" aria-pressed="true">All</button>
+              <button type="button" data-group="area" aria-pressed="false">Area</button>
+              <button type="button" data-group="tag" aria-pressed="false">Tag</button>
+              <button type="button" data-group="sensor" aria-pressed="false">Measurement</button>
+            </div>
+            
+            <div id="filter-options" class="filters" role="group" aria-label="Filter options" hidden></div>
+            
+            <div class="toolbar">
+              <button type="button" id="refresh-button">Refresh</button>
+              <button type="button" id="save-view">Save view as default</button>
+              <button type="button" id="clear-view">Clear saved view</button>
+            </div>
+            
+            <p id="last-updated" class="last-updated">Data last updated: not loaded yet</p>
+            <p id="data-status" class="status" role="status" aria-live="polite"></p>
+            <div id="data-list" class="data-grid" aria-busy="false"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width">
+        <p>AirCheck shows volunteer sensor data from openSenseMap. It is for information only and does not replace official
+      air-quality sources such as AirNow.</p>
+    </div>
+    </footer>
+  </body>
+</html>
